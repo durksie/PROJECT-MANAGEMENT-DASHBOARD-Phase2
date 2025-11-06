@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "author": "John Doe",
+    "authorRole": "Frontend Developer",
+    "authorAvatar": "/diverse-person-portrait.png",
+    "content": "Just launched the new UI framework! Really excited about the performance improvements.",
+    "timestamp": "2 hours ago",
+    "likes": 12,
+    "comments": 3,
+    "type": "post"
+  },
+  {
+    "id": 2,
+    "author": "Sarah Wilson",
+    "authorRole": "Project Manager",
+    "authorAvatar": "/diverse-group-five.png",
+    "content": "ANNOUNCEMENT: Team lunch this Friday at 12:30 PM in the main cafeteria. Please confirm your attendance!",
+    "timestamp": "1 day ago",
+    "likes": 24,
+    "comments": 8,
+    "type": "announcement"
+  },
+  {
+    "id": 3,
+    "author": "Jane Smith",
+    "authorRole": "UI/UX Designer",
+    "authorAvatar": "/diverse-group-conversation.png",
+    "content": "New design system components are ready for review. Check out the Figma link in the project documentation.",
+    "timestamp": "3 days ago",
+    "likes": 18,
+    "comments": 5,
+    "type": "post"
+  }
+]
